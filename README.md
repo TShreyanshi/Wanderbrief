@@ -60,7 +60,3 @@ wanderbrief/
 ```
 
 ---
-
-## Interview Talking Points
-
-> "I built WanderBrief — a travel planning tool where you enter a destination, dates, and trip style, and it generates a full travel brief using the Gemini API. The interesting part was prompt engineering — structuring the output into sections like itinerary, hidden gems, budget breakdown, and safety tips so it's consistently formatted and actually useful, not just free-flowing text."
